@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Node modules
+backend/node_modules/
+frontend/node_modules/
+dashboard/node_modules/
+
+# Environment files
+backend/.env
+frontend/.env
+dashboard/.env
+
+# Logs
+*.log
